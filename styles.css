@@ -641,3 +641,5 @@ body { font-size: 17px; }
     .home-hero .hero-note { display: flex; margin-top: 14px; font-size: 13px; line-height: 1.5; }
     .floating-chat { display: flex; right: 10px; padding: 10px 12px; font-size: 12px; }
 }
+
+@media (max-width: 760px) { .home-hero .photo-credit { top: auto; right: auto; bottom: 14px; left: 24px; max-width: calc(100% - 48px); } }
