@@ -586,3 +586,58 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .home-hero .hero-actions .text-link { display: none; }
   .home-hero .hero-kannada, .home-hero .hero-note { display: none; }
 }
+
+
+body { font-size: 17px; }
+.announcement { font-size: 12px; }
+.brand-name { font-size: 13px; }
+.primary-nav > a { font-size: 14px; }
+.eyebrow, .section-kicker { font-size: 12px; }
+.hero-lead { font-size: 18px; }
+.hero-kannada { font-size: 16px; }
+.hero-note { font-size: 13px; }
+.button, .text-link { font-size: 15px; }
+.fact-label { font-size: 13px; }
+.timeline-label, .place-number { font-size: 12px; }
+.timeline-item p, .place-card p, .visit-copy > p, .property-intro > p { font-size: 17px; }
+.tradition-note p { font-size: 16px; }
+.visit-detail p { font-size: 15px; }
+.property-note, .form-disclaimer, .consent { font-size: 14px; }
+.sources-heading > p, .sources-list p { font-size: 16px; }
+.sources-list a, .history-toc a { font-size: 14px; }
+.source-method, .history-method { font-size: 13px; }
+.history-chapter p { font-size: 17px; }
+.history-citation { font-size: 13px; }
+.footer-bottom, .back-top { font-size: 12px; }
+.home-hero .hero-note { font-size: 13px; }
+.home-hero .photo-credit { font-size: 11px; }
+.property-intro > .contact-call { margin: 15px 0 0; color: #62675d; }
+.contact-call a { color: var(--green); font-weight: 700; text-underline-offset: 3px; white-space: nowrap; }
+
+@media (max-width: 760px) {
+    .announcement { font-size: 11px; }
+    .hero-lead, .home-hero .hero-lead { font-size: 17px; }
+    .hero-kannada { font-size: 15px; }
+    .fact-label { font-size: 12px; }
+    .timeline-item p, .place-card p, .visit-copy > p, .property-intro > p,
+    .history-chapter p { font-size: 16px; }
+    .visit-detail p { font-size: 14px; }
+    .property-note, .form-disclaimer, .consent { font-size: 13px; }
+    .sources-heading > p { font-size: 15px; }
+    .sources-list p { font-size: 14px; }
+    .source-method, .history-method, .history-sources .source-method { font-size: 12px; }
+    .history-toc a, .sources-list a { font-size: 13px; }
+    .mobile-dock a { font-size: 12px; }
+    .home-hero .photo-credit { font-size: 10px; }
+}
+
+@media (max-width: 380px) {
+    .home-hero { padding-top: 22px; align-items: start; }
+    .home-hero h1 { margin-top: 8px; margin-bottom: 8px; font-size: 36px; }
+    .home-hero .hero-lead { font-size: 16px; line-height: 1.55; }
+    .home-hero .hero-actions { margin-top: 10px; }
+    .home-hero .hero-kannada { display: block; font-size: 13px; line-height: 1.5; }
+    .home-hero .hero-actions .text-link { display: inline; font-size: 13px; }
+    .home-hero .hero-note { display: flex; margin-top: 14px; font-size: 13px; line-height: 1.5; }
+    .floating-chat { display: flex; right: 10px; padding: 10px 12px; font-size: 12px; }
+}
