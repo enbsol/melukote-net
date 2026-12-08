@@ -1,6 +1,6 @@
 # Melukote.net
 
-A lightweight, responsive, SEO-friendly static website for Melukote. It uses plain HTML, CSS and JavaScript and can be hosted on GitHub Pages without a server or build step.
+A lightweight, responsive, SEO-friendly static website for Melukote, including a dedicated, source-noted history page. It uses plain HTML, CSS and JavaScript and can be hosted on GitHub Pages without a server or build step.
 
 ## Set up the contact options
 
@@ -45,7 +45,7 @@ For `www.melukote.net`, add a CNAME record with name `www` and value `enbsol.git
 
 ## Content and image attribution
 
-History and visitor information are paraphrased from the linked [Mandya District Administration Melukote page](https://mandya.nic.in/en/tourist-place/melukote/) and [Karnataka Tourism Melukote page](https://karnatakatourism.org/en/destinations/melukote/). Local religious narratives are identified as tradition, not archaeological fact. The hero image is by Philanthropist 1 and is licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The temple and Yoga Narasimha photos in the place cards are by A.Murali under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); the Kalyani tank photo is by Shveta under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See the image links in the page's Sources section for each file's details.
+History and visitor information are paraphrased from the linked [Mandya District Administration Melukote page](https://mandya.nic.in/en/tourist-place/melukote/), [Karnataka Tourism Melukote page](https://karnatakatourism.org/en/destinations/melukote/), and the [IGNCA report on Melukote temple rituals](https://ignca.gov.in/procession-on-the-temple-terrace/). The dedicated [history page](./history.html) distinguishes official historical descriptions from sacred local traditions. The hero image is by Philanthropist 1 and is licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The temple and Yoga Narasimha photos in the place cards are by A.Murali under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); the Kalyani tank photo is by Shveta under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See the image links in the page's Sources section for each file's details.
 
 ## Local preview
 

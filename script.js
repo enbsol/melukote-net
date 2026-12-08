@@ -35,11 +35,11 @@
     chatLink.target = "_blank";
     chatLink.rel = "noopener noreferrer";
     chatLink.setAttribute("aria-label", "Chat about Melukote property on WhatsApp");
-    setupNotice.hidden = true;
+    if (setupNotice) setupNotice.hidden = true;
   } else {
     if (form) form.hidden = true;
     if (setupNotice) setupNotice.hidden = false;
-    if (chatLink) chatLink.href = "#property";
+    if (chatLink) chatLink.href = form ? "#property" : "index.html#property";
   }
 
   if (form) {
