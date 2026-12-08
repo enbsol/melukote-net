@@ -644,4 +644,4 @@ body { font-size: 17px; }
 
 @media (max-width: 760px) { .home-hero .photo-credit { top: auto; right: auto; bottom: 14px; left: 24px; max-width: calc(100% - 48px); } }
 
-@media (min-width: 360px) and (max-width: 760px) { .home-hero .hero-actions { flex-wrap: nowrap; column-gap: 8px; } .home-hero .button-dark { padding-right: 18px; padding-left: 18px; gap: 14px; } }
+@media (min-width: 350px) and (max-width: 760px) { .home-hero .hero-actions { flex-wrap: nowrap; column-gap: 6px; } .home-hero .button-dark { padding-right: 16px; padding-left: 16px; gap: 12px; } }
