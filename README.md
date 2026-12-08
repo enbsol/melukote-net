@@ -45,7 +45,7 @@ For `www.melukote.net`, add a CNAME record with name `www` and value `enbsol.git
 
 ## Content and image attribution
 
-History and visitor information are paraphrased from the linked [Mandya District Administration Melukote page](https://mandya.nic.in/en/tourist-place/melukote/) and [Karnataka Tourism Melukote page](https://karnatakatourism.org/en/destinations/melukote/). Local religious narratives are identified as tradition, not archaeological fact. The temple photograph in the hero is by Philanthropist 1 and is licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); see the image's [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Melukotetemple.jpg) for attribution and licence details.
+History and visitor information are paraphrased from the linked [Mandya District Administration Melukote page](https://mandya.nic.in/en/tourist-place/melukote/) and [Karnataka Tourism Melukote page](https://karnatakatourism.org/en/destinations/melukote/). Local religious narratives are identified as tradition, not archaeological fact. The hero image is by Philanthropist 1 and is licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The temple and Yoga Narasimha photos in the place cards are by A.Murali under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); the Kalyani tank photo is by Shveta under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See the image links in the page's Sources section for each file's details.
 
 ## Local preview
 
