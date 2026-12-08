@@ -87,3 +87,25 @@
     formSlot.hidden = false;
   }
 })();
+
+
+(function () {
+    var config = window.MELUKOTE_CONFIG || {};
+    var number = (config.whatsappNumber || "").replace(/\D/g, "");
+    var intro = document.querySelector(".property-intro");
+    var note = intro && intro.querySelector(".property-note");
+    if (!note || number.length < 10 || number.length > 15) return;
+
+   var displayNumber = number.length === 12 && number.indexOf("91") === 0
+      ? "+91 " + number.slice(2, 7) + " " + number.slice(7)
+         : "+" + number;
+    var contact = document.createElement("p");
+    var link = document.createElement("a");
+    contact.className = "contact-call";
+    contact.appendChild(document.createTextNode("Prefer to call? "));
+    link.href = "tel:+" + number;
+    link.textContent = displayNumber;
+    link.setAttribute("aria-label", "Call " + displayNumber);
+    contact.appendChild(link);
+    note.insertAdjacentElement("afterend", contact);
+})();
