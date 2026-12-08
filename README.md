@@ -50,3 +50,6 @@ History and visitor information are paraphrased from the linked [Mandya District
 ## Local preview
 
 Open `index.html` in a browser, or serve this folder with any static HTTP server. No dependencies or build step are required.
+
+
+Live history guide: [melukote.net/history.html](https://melukote.net/history.html).
